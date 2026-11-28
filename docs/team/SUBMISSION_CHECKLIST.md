@@ -18,6 +18,19 @@ Verified against the original seven-page Fall 2026 assignment, particularly subm
 | Completion and three target-versus-actual release criteria | [Word](MediHub_SQE_Continuous_Report_Verified.docx) · [detailed rubric](FINAL_RUBRIC_AUDIT.md) | Yes / inspect native outcome links | Final §22 | The final production decision is HOLD. |
 | One final PDF and one Git ZIP | Manual export and packaging | Pending student action | DOCX is the editable source | Keep `.git` in ZIP. Check exported links, figures and filename before submitting. |
 
+## Layout and package verification
+
+| Required item | Repository location and Word reference | Current proof or remaining action |
+|---|---|---|
+| Public repository, baseline and Git history | [Root README](../../README.md), [report](MediHub_SQE_Continuous_Report_Verified.docx) §1; hidden `.git/` in the checkout | Public team link and upstream are documented. `baseline-v0` resolves to the original commit. Verify hidden `.git/` in the future ZIP. |
+| Safe runnable setup, scripts, test inputs and versions | [Windows setup](../setup.md#windows-sqe-demo-with-isolated-synthetic-data), [team tests](../../tests/team/), [generator input](../../tests/team/data/appointments.openapi.yaml), [versions](../../tests/team/evidence/final-reconstruction/windows-tools.json), Word §§8, 14 and 17–20 | Run on isolated SQLite. The Word setup includes the path guard, SHA-256 check and loopback server. The historical copy of the assignment is local under `_codex_inputs/`. |
+| Original evidence and traceability | [Detailed FR-to-case register](REQUIREMENTS_TRACEABILITY.md) and [reconstruction index](../../tests/team/evidence/final-reconstruction/README.md), Word §§13–14 and 17–21 | Exact case IDs, JUnit files and per-input ledgers. Commit-pinned target checks are in the [Word link ledger](FINAL_REPORT_HYPERLINK_AUDIT.csv). Retain native report assets. |
+| Finding root cause, severity, risk and correction | [Findings evidence](../../tests/team/evidence/final-reconstruction/findings-register.csv), Word §§12 and 21.1 | Word distinguishes the scored central register, supplementary cross-phase risks and original historical finding IDs. Existing unresolved issues remain open. |
+| Team ownership and AI disclosure | [Schedule and allocations](project-schedule-and-effort.md), [preserved prompts](ai_prompts/), Word §§11, 21.2 | Retain 144 reported approximate hours plus six planned. Members must personally verify their work and prepare for the viva. |
+| Final three criteria and release decision | [Continuous report](MediHub_SQE_Continuous_Report_Verified.docx), §22 | The final comparison uses predeclared targets and links the applicable run. The final paragraph records HOLD. |
+| File preservation and packaging | [Complete inventory](FINAL_REPOSITORY_INVENTORY.md), [every Markdown file](FINAL_MARKDOWN_INVENTORY.md), [proposed cleanup](PROPOSED_SUBMISSION_CLEANUP.md), [Word layout audit](FINAL_REPORT_LAYOUT_AUDIT.md) | The inventory records the local pre-correction snapshot. Cleanup awaits approval. Use a full Git checkout; GitHub's source archive omits `.git`. |
+| Pending author evidence and final package | [Manual Phase 2 screenshot guide](PHASE2_MANUAL_SCREENSHOT_GUIDE.md), Word §14.6; registration evidence in §§1 and 9 | Author captures and inserts Phase 2 figures, obtains authentic registration proof if available, and reviews the finished Word file before manual export. Review PR #19 and use the approved revision for packaging. |
+
 ## Manual packaging
 
 The original grading instructions use `Project_RollNumber1_RollNumber2_RollNumber3_Section` plus the extension. The verified records list Syed Ayaan Haider **24i-3086**, Shaheer Shoaib **24i-3064**, and Momin Shafique **24i-3154**. Use section suffix **A**, following the assignment’s example for Section A (SE-A in the cover).
