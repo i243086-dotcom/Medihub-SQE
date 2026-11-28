@@ -12,8 +12,10 @@ Production code matches integrated main `50554b9aefbf514bc4998aed1bedd20441f793f
 | Real isolated Windows frontend, synthetic sign-in and protected read HTTP 200 | [Startup and SQLite hash check](windows-setup-smoke.json) |
 | Original CFG source and recount | [Numbered graph and edges](../phase2/closure/booking-cfg.md) · [Recount](cfg-verification.json) |
 | Exact FR → rule → risk → executed ID → result | [Requirements trace](requirements-trace.csv) · [Concrete executable registry](current-execution-registry.csv) |
+| Checked assertion and native evidence for each FR | [FR-01–FR-10 reader matrix](../../../../docs/team/REQUIREMENTS_TRACEABILITY.md) |
+| Complete rendered CFG and exact revision Sonar comparison | [CFG evidence](../phase2/cfg/README.md) |
 | Cross-phase, deduplicated findings | [Finding-level register](findings-register.csv) · [Full rubric](../../../../docs/team/FINAL_RUBRIC_AUDIT.md) |
-| Full Word pagination and media verification | [Word layout record](word-layout.json) |
+| Full Word pagination and media verification | [Current precision-edited layout record](precision-word-layout.json) · [Earlier reconstruction layout](word-layout.json) |
 
 ## Reproduce on Windows
 
