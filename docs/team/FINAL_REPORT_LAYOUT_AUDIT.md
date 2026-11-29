@@ -37,3 +37,11 @@ Reviewed on 29 November 2026 against all seven pages of the original assignment 
 | Viva, ownership and AI use | §§11 and 21.2. Allocation, AI-use table and preserved prompts. | Individual viva and authentic contribution verification remain with the team. |
 
 The supporting [full rubric audit](FINAL_RUBRIC_AUDIT.md) retains earlier checkpoint detail. The [issue lifecycle](DEFECT_LIFECYCLE_AND_GQM.md) and [screenshot ledger](PHASE2_SCREENSHOT_VERIFICATION.md) record the current document review.
+
+## Follow-up after PR #19 merged
+
+The audit above describes the earlier review. [PR #19](https://github.com/i243086-dotcom/Medihub-SQE/pull/19) merged on 29 November 2026 at 16:09:56 PKT as `b909c3f507f8c4a2de9aeb1c1cf91f8fc7020be5`, after teammate approval and the successful [validation run](https://github.com/i243086-dotcom/Medihub-SQE/actions/runs/46253929520). The latest issue check found four closed (#7–#10) and five open (#5, #6, #12, #14, #15). The [lifecycle record](DEFECT_LIFECYCLE_AND_GQM.md) distinguishes the remaining rollout, policy and security risks.
+
+In Word, eight issue-status statements and five PR references were corrected, with the historical issue checkpoint and CI results preserved. Only the source-column widths in the FR table and the white-box production-file table were adjusted to keep the two identifiers whole. Microsoft Word rendered 96 pages (previously 95), 59 tables and 44 figures. All changed page bodies were inspected. No blank pages, new clipping or table overflow were found. Image bytes, captions, dimensions and hyperlink destinations are unchanged. The 58 pinned and 21 live link targets were checked with zero broken targets. The three release criteria and the final HOLD paragraph are unchanged.
+
+DOCX SHA-256 `bda8fb4c3aa0eaf89cd4eb39e2bbffa43608504bc7415ef209d03d81f8754560`.
