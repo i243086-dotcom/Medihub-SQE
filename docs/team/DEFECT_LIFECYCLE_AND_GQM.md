@@ -1,6 +1,6 @@
 # Final defect lifecycle and monitoring
 
-The final GitHub review on 29 November 2026 confirmed nine tracked issues. Four validation issues (#7–#10) are closed as completed after verified fixes and regressions. The five open issues are #5 and #12 for existing-database rollout, #6 for reopening policy, and #14 and #15 for security. The six fix commits remain integrated in main. Existing verification comments are linked below or on the corresponding issues.
+The final GitHub review on 29 November 2026 confirmed nine tracked issues. Four validation issues (#7–#10) are closed as completed after verified fixes and regressions. The five open issues are #5 and #12 for existing-database rollout, #6 for reopening policy, and #14 and #15 for security. The verified fixes for all six confirmed defects remain integrated in main. Existing verification comments are linked below or on the corresponding issues.
 
 | Issue | Scope | GitHub severity / priority | State | Fix commit | Regression / evidence | Root cause | Risk | Triage and residual action |
 |---|---|---|---|---|---|---|---|---|
