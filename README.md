@@ -10,6 +10,32 @@ A modern, professional web application for comprehensive hospital management wit
 
 ## What is this project?
 
+### Team SQE project and reproduction
+
+Our SE3002 project tests two connected MediHub workflows: patient appointment booking and cancellation. It uses the real Flask/Vue interface, HTTP API and SQLite with synthetic records. The public [team repository](https://github.com/i243086-dotcom/Medihub-SQE) preserves the [original MIT-licensed upstream](https://github.com/aloktripathi1/Medihub) at tag `baseline-v0`, commit `e58ce855f5fb0c725ece13fa0a44d25486078465`.
+
+Use **Python 3.11** on Windows. Follow the [team Windows setup, isolated seed, localhost startup and reset](docs/setup.md#windows-sqe-demo-with-isolated-synthetic-data). Its fresh temporary SQLite database is separate from the development database. After installing the app and team test dependencies, run from the repository root in PowerShell:
+
+```powershell
+& .\.venv\Scripts\python.exe -m pytest tests/team/unit tests/team/api -q
+# First install Playwright Chromium and set MEDIHUB_BROWSER_ASSETS as shown in the setup guide.
+& .\.venv\Scripts\python.exe -m pytest tests/team/e2e --browser chromium -q
+```
+
+| What to reproduce or inspect | Repository entry point |
+|---|---|
+| Native test results, tool versions and current reproducible commands | [Evidence index](tests/team/evidence/final-reconstruction/README.md) and [Windows tools](tests/team/evidence/final-reconstruction/windows-tools.json) |
+| OpenAPI, generator and executable test data | [Specification](tests/team/data/appointments.openapi.yaml), [generator](tests/team/tools/generate_appointment_cases.py), [active cases](tests/team/data/appointment_cases.json), [consumer](tests/team/api/test_generated_appointments.py) and [EP/BVA matrix](tests/team/evidence/final-reconstruction/ep-bva-matrix.csv) |
+| Requirements, MCC/MC/DC, manual CFG and SonarQube | [Requirements trace](docs/team/REQUIREMENTS_TRACEABILITY.md), [MCC/MC/DC and coverage report index](docs/team/PHASE2_FINAL_TECHNICAL_AUDIT.md), [full CFG and scan evidence](tests/team/evidence/phase2/cfg/README.md) |
+| Mutation and Playwright use cases | [Native mutation summary](tests/team/evidence/phase2/independent-closure/final-ci/mutation/summary.json), [mutation tool wrapper](tests/team/tools/phase2_mutation.py), [executed browser JUnit](tests/team/evidence/final-reconstruction/browser.xml) and [use cases](docs/team/PHASE2_USE_CASES.md) |
+| Phase 3 authenticated usability and accessibility | [Native Playwright, Lighthouse and axe-core results and reproduction](tests/team/evidence/phase3/native/README.md) |
+| Phase 4 defensive security on localhost | [Role decisions, native passive ZAP and dependency audit](tests/team/evidence/phase4/native/README.md) |
+| Phase 5 availability load and booking recovery | [k6 script, environment, native runs and recovery artifacts](tests/team/evidence/phase5/README.md) |
+| CI, blocked and corrected workflows | [CI configuration](.github/workflows/phase2-quality.yml), [blocked PR #11 run](https://github.com/i243086-dotcom/Medihub-SQE/actions/runs/45662563964), [booking regression before](https://github.com/i243086-dotcom/Medihub-SQE/actions/runs/45217711369/job/137843248708), [booking regression after](https://github.com/i243086-dotcom/Medihub-SQE/actions/runs/45218777165/job/137847005597), [all checks passing after the Phase 2 correction](https://github.com/i243086-dotcom/Medihub-SQE/actions/runs/45663975402) and [correction PR #19](https://github.com/i243086-dotcom/Medihub-SQE/pull/19) |
+| Final report and student submission | [Continuous Word report](docs/team/MediHub_SQE_Continuous_Report_Verified.docx), [submission checklist](docs/team/SUBMISSION_CHECKLIST.md) and [rubric audit](docs/team/FINAL_RUBRIC_AUDIT.md) |
+
+### Original project overview
+
 This is a hospital management system I built for managing appointments between doctors and patients. It has three types of users:
 - **Admin** - Manages doctors and patients
 - **Doctors** - View appointments and update treatment records

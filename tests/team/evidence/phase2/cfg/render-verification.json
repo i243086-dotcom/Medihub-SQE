@@ -1,0 +1,53 @@
+{
+  "renderer": "Mermaid 11.12.2, official npm distribution",
+  "chromium_version": "159.0.8154.6",
+  "playwright_version": "1.65.2",
+  "mermaid_bundle_sha256": "d0830a6c05546e9edb8fe20a8f545f3e0dc7c4c3134d584bad9c13a99d7a71e0",
+  "full": {
+    "nodes": 69,
+    "edges": 91,
+    "viewBox": "0 0 6476 7411.5",
+    "definition_sha256": "f8844c6f824159dbc4b43ed73984b2f39d577fefb577e01bad5a830cf67b7566",
+    "svg_sha256": "aa041a09cdbd268dac8b385c2876386cbdaef6325861a1445156e24df08cb12d"
+  },
+  "overview": {
+    "nodes": 8,
+    "edges": 11,
+    "viewBox": "0 0 600.1072998046875 898.5",
+    "definition_sha256": "1f69c0179bfe6646d6e8ff7918dd658ff391587d43d4bc30c7897cfbf1b7c418",
+    "svg_sha256": "3b968ef3ad5f9a7657084f91f39e0deafcfbcf3ac7c867297053186b32e644fe"
+  },
+  "source_path": "backend/routes/patient.py",
+  "function_span": [
+    213,
+    339
+  ],
+  "source_derived_edges_match_original": true,
+  "components": 1,
+  "split_nodes": 23,
+  "structural_complexity": 24,
+  "diagram_view": "Full SVG preserves the archival Mermaid IDs and all endpoint pairs. The overview is intentionally simplified.",
+  "source_application_revision": "50554b9aefbf514bc4998aed1bedd20441f793f3",
+  "explicit_condition_checks": 20,
+  "handled_exception_dispatches": 3,
+  "explicit_boolean_short_circuit": [
+    {
+      "line": 237,
+      "extra_paths": 2
+    },
+    {
+      "line": 242,
+      "extra_paths": 1
+    },
+    {
+      "line": 246,
+      "extra_paths": 1
+    },
+    {
+      "line": 275,
+      "extra_paths": 1
+    }
+  ],
+  "expanded_convention": "Explicit Boolean and/or only. Chained comparisons are kept together.",
+  "expanded_complexity": 29
+}

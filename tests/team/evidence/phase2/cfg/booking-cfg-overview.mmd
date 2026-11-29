@@ -1,0 +1,12 @@
+flowchart TD
+    A["Enter booking handler"] --> B["Patient, blacklist and request validation"]
+    B -->|valid| C["Doctor, date, time and same-day cutoff"]
+    C -->|valid| D["Availability, doctor slot and patient conflict"]
+    D -->|free| E["Persist booking and check commit"]
+    E -->|committed| F["HTTP 200 · booked"]
+    B -->|reject| G["Controlled rejection"]
+    C -->|reject| G
+    D -->|reject| G
+    E -->|conflict| G
+    F --> H["Shared exit"]
+    G --> H
